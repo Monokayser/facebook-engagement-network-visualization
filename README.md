@@ -1,15 +1,31 @@
-# Visual Analytics and Network Analysis of Facebook Engagement Using Python
+<p align="center">
+  <img src=".github/assets/banner.svg" width="100%" alt="Facebook Engagement and Network Analysis: 7,050 posts and seven graph exercises">
+</p>
 
-A reproducible academic project that analyzes 7,050 anonymized Facebook posts and completes seven graph-visualization exercises with Python, Pandas, NetworkX, Matplotlib, NumPy, SciPy, and Plotly.
+<p align="center">
+  Visual analytics and network analysis of Facebook engagement using Python, with a website, notebooks and an academic report built by one command.
+</p>
 
-**Public website:** [GitHub Pages](https://monokayser.github.io/facebook-engagement-network-visualization/)
-**Source repository:** [Monokayser/facebook-engagement-network-visualization](https://github.com/Monokayser/facebook-engagement-network-visualization)
+<p align="center">
+  <a href="https://monokayser.github.io/facebook-engagement-network-visualization/"><b>Open the website</b></a> ·
+  <a href="https://monokayser.github.io/facebook-engagement-network-visualization/exercises/">Exercises</a> ·
+  <a href="report/report.pdf">Report (PDF)</a> ·
+  <a href="notebooks/">Notebooks</a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Monokayser/facebook-engagement-network-visualization/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/Monokayser/facebook-engagement-network-visualization/ci.yml?branch=main&style=flat-square&label=tests" alt="Test status"></a>
+  <img src="https://img.shields.io/badge/Python-3.12-1f2937?style=flat-square&logo=python&logoColor=white" alt="Python 3.12">
+  <img src="https://img.shields.io/badge/NetworkX-1f2937?style=flat-square" alt="NetworkX">
+  <img src="https://img.shields.io/badge/Plotly-1f2937?style=flat-square&logo=plotly&logoColor=white" alt="Plotly">
+  <img src="https://img.shields.io/badge/Jupyter-1f2937?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter">
+  <img src="https://img.shields.io/badge/License-MIT-1f2937?style=flat-square" alt="License MIT">
+</p>
 
 **Student:** S. M. Monowar Kayser (`253-25-019`)  
 **Course:** Data Visualization (`CSE628`), Summer 2026  
 **Teacher:** Sadat Hasan, Adjunct Faculty  
-**Department:** Department of Computer Science and Engineering  
-**University:** Daffodil International University
+**Department:** Department of Computer Science and Engineering, Daffodil International University
 
 ## Project overview
 
@@ -48,6 +64,11 @@ The official UCI archive was used because Kaggle API credentials were not config
 
 ## Key findings
 
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/chart-engagement-dark.svg"><img src=".github/assets/chart-engagement-light.svg" width="49%" alt="Mean and median engagement per post. Video 1,042 and 458, status 478 and 141, link 380 and 53, photo 200 and 40"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/chart-posts-dark.svg"><img src=".github/assets/chart-posts-light.svg" width="49%" alt="Posts by type: photo 4,288, video 2,334, status 365, link 63"></picture>
+</p>
+
 - The table records 1,622,326 reactions, 1,581,710 comments, and 282,159 shares.
 - Mean total engagement is 494.50, while the median is 69, confirming strong right skew.
 - Videos have the highest observed mean total engagement (1,041.57); this is descriptive, not causal.
@@ -57,6 +78,31 @@ The official UCI archive was used because Kaggle API credentials were not config
 - Section 6's BA graph has 196 edges with seeded weights from 1 to 10.
 - Watts-Strogatz captures clustering and short paths, while Barabási-Albert captures hubs and heterogeneous degree.
 - Recommendation Systems is the strongest synthetic bridge by inverse-strength weighted betweenness (`0.5385`).
+
+## Gallery
+
+<table>
+  <tr>
+    <td width="50%"><img src="visualizations/static/g_ppi_layout_comparison.png" alt="One graph drawn with six layouts"><br><sub>Exercise 2: one graph, six layouts</sub></td>
+    <td width="50%"><img src="visualizations/static/domain_graph.png" alt="Applied AI and multimedia knowledge graph"><br><sub>Exercise 7: applied AI and multimedia knowledge graph (synthetic)</sub></td>
+  </tr>
+</table>
+
+## Pipeline
+
+```mermaid
+flowchart LR
+    D[("UCI dataset<br>7,050 posts")] --> C["Clean and add features"]
+    C --> E["Engagement analysis"]
+    S["Synthetic graphs"] --> N["Seven network exercises"]
+    E --> O["Figures and tables"]
+    N --> O
+    O --> R["Report"]
+    O --> J["Notebooks"]
+    O --> W["Website"]
+```
+
+`python main.py` runs every step.
 
 ## Technology
 
