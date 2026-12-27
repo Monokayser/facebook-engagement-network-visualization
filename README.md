@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=".github/assets/banner.svg" width="100%" alt="Facebook Engagement and Network Analysis: 7,050 posts and seven graph exercises">
+  <picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/banner-dark.svg"><img src=".github/assets/banner-light.svg" width="100%" alt="Facebook Engagement and Network Analysis"></picture>
 </p>
 
 <p align="center">
@@ -15,11 +15,11 @@
 
 <p align="center">
   <a href="https://github.com/Monokayser/facebook-engagement-network-visualization/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/Monokayser/facebook-engagement-network-visualization/ci.yml?branch=main&style=flat-square&label=tests" alt="Test status"></a>
-  <img src="https://img.shields.io/badge/Python-3.12-1f2937?style=flat-square&logo=python&logoColor=white" alt="Python 3.12">
-  <img src="https://img.shields.io/badge/NetworkX-1f2937?style=flat-square" alt="NetworkX">
-  <img src="https://img.shields.io/badge/Plotly-1f2937?style=flat-square&logo=plotly&logoColor=white" alt="Plotly">
-  <img src="https://img.shields.io/badge/Jupyter-1f2937?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter">
-  <img src="https://img.shields.io/badge/License-MIT-1f2937?style=flat-square" alt="License MIT">
+  <img src="https://img.shields.io/badge/Python-3.12-1f2937?style=flat-square&labelColor=1f2937&logo=python&logoColor=white" alt="Python 3.12">
+  <img src="https://img.shields.io/badge/NetworkX-1f2937?style=flat-square&labelColor=1f2937" alt="NetworkX">
+  <img src="https://img.shields.io/badge/Plotly-1f2937?style=flat-square&labelColor=1f2937&logo=plotly&logoColor=white" alt="Plotly">
+  <img src="https://img.shields.io/badge/Jupyter-1f2937?style=flat-square&labelColor=1f2937&logo=jupyter&logoColor=white" alt="Jupyter">
+  <img src="https://img.shields.io/badge/License-MIT-1f2937?style=flat-square&labelColor=1f2937" alt="License MIT">
 </p>
 
 **Student:** S. M. Monowar Kayser (`253-25-019`)  
